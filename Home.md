@@ -31,7 +31,7 @@ make config
 
 Step 6: Test Asterisk 20.4.0
 
-service asterisk status
+service asterisk status<p>
 service asterisk start
 service asterisk status
 asterisk -rvvvv
