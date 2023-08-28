@@ -1,4 +1,4 @@
-Welcome to the Asterisk-Release-20.4.0-wiki wiki!
+Welcome to the Asterisk-Release-20.4.0-wiki!
 # Asterisk-Release-20.4.0-wiki
 Install Asterisk v20.4.0 on Ubuntu or Debian 12
 Step1: Install Debian 12 or Ubuntu
