@@ -35,3 +35,7 @@ service asterisk status<p>
 service asterisk start<p>
 service asterisk status<p>
 asterisk -rvvvv<p>
+
+Step 7: Install testing tool
+
+apt-get install sngrep
