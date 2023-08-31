@@ -9,9 +9,9 @@ apt-get install libedit-dev git curl wget libnewt-dev libssl-dev libncurses5-dev
 
 Step 3: Download the source code<p>
 
-cd /usr/src/ <p>wget https://downloads.asterisk.org/pub/telephony/asterisk/asterisk-20.4.0.tar.gz<p>
+cd /usr/src/ <p> wget https://downloads.asterisk.org/pub/telephony/asterisk/asterisk-20.4.0.tar.gz<p>
 
-Step 4: Extract<p> tar xfv asterisk-20.4.0.tar.gz<p>
+Step 4: Extract <p> tar xfv asterisk-20.4.0.tar.gz<p>
 
 Step 5 : Install Asterisk <p>
 
