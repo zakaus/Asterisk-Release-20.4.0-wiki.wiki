@@ -89,8 +89,9 @@ user = USER	<p>
 pass = Pass     <p>
 
 ===== 3 ===== <p>
-ldconfig <p>
+
 chown -R asterisk:asterisk /var/spool/asterisk /var/run/asterisk /etc/asterisk /var/{lib,log,spool}/asterisk /usr/lib/asterisk <p>
+ldconfig <p>
 ===== 4 ===== <p>
 systemctl start asterisk <p>
 
