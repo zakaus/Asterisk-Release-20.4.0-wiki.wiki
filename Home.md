@@ -41,7 +41,7 @@ Step 7: Install testing tool
 apt-get install sngrep <p> 
 <p>
 
-_______ Enviroment for instalation GUI _____________ <p>
+_______ Environment for instalation GUI _____________ <p>
 
 ===== 1 =====<p>
 groupadd asterisk && useradd -d /var/lib/asterisk -g asterisk asterisk <p>
