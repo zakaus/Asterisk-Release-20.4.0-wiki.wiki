@@ -68,6 +68,16 @@ cd /usr/src && cd asterisk-gui && ./configure && make && make install && cd /usr
 nano /etc/asterisk/http.conf <p>
 CTRL + X > Y    For save Config <p>
 
+enabled=yes <p>
+bindaddr=0.0.0.0 <p>
+bindport=8145 <p>
+prefix=NIKO <p>
+enable_static=yes <p>
+redirect = / /NIKO/static/config/index.html <p>
+
+
+
+
 nano /etc/asterisk/manager.conf <p>
 CTRL + X > Y    For save Config <p>
 
