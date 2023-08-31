@@ -38,4 +38,52 @@ asterisk -rvvvv<p>
 
 Step 7: Install testing tool
 
-apt-get install sngrep
+apt-get install sngrep <p> 
+<p>
+
+_______ Enviroment for instalation GUI _____________ <p>
+
+===== 1 =====<p>
+groupadd asterisk && useradd -d /var/lib/asterisk -g asterisk asterisk <p>
+===== 2 ===== <p>
+sed -i 's/#AST_USER="asterisk"/AST_USER="asterisk"/g' /etc/default/asterisk && sed -i 's/#AST_GROUP="asterisk"/AST_GROUP="asterisk"/g'  /etc/default/asterisk <p>
+===== 3 ===== <p>
+sed -i 's/;runuser = asterisk/runuser = asterisk/g' /etc/asterisk/asterisk.conf && sed -i 's/;rungroup = asterisk/rungroup = asterisk/g' /etc/asterisk/asterisk.conf <p>
+===== 4 ===== <p>
+chown -R asterisk:asterisk /var/spool/asterisk /var/run/asterisk /etc/asterisk /var/{lib,log,spool}/asterisk /usr/lib/asterisk <p>
+===== 5 ===== <p>
+systemctl start asterisk <p>
+===== 6 ===== <p>
+asterisk -rvvv <p>
+
+
+==================== Asterisk GUI Web Interfaces ==================== <p>
+
+cd /usr/src && svn co http://svn.digium.com/svn/asterisk-gui/trunk asterisk-gui <p>
+===== 1 ===== <p>
+cd /usr/src && cd asterisk-gui && ./configure && make && make install && cd /usr/src && cd asterisk-13.23.0 && make samples <p>
+
+===== 2 ===== <p>
+
+nano /etc/asterisk/http.conf <p>
+CTRL + X > Y    For save Config <p>
+
+nano /etc/asterisk/manager.conf <p>
+CTRL + X > Y    For save Config <p>
+
+user = USER	<p>
+pass = Pass     <p>
+
+===== 3 ===== <p>
+chown -R asterisk:asterisk /var/spool/asterisk /var/run/asterisk /etc/asterisk /var/{lib,log,spool}/asterisk /usr/lib/asterisk <p>
+===== 4 ===== <p>
+systemctl start asterisk <p>
+
+
+asterisk -rvvv <p>
+
+reload <p>
+
+IP:8145 
+
+
