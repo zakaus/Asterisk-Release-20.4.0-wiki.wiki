@@ -66,7 +66,6 @@ cd /usr/src && cd asterisk-gui && ./configure && make && make install && cd /usr
 ===== 2 ===== <p>
 
 nano /etc/asterisk/http.conf <p>
-CTRL + X > Y    For save Config <p>
 
 enabled=yes <p>
 bindaddr=0.0.0.0 <p>
@@ -74,17 +73,23 @@ bindport=8145 <p>
 prefix=NIKO <p>
 enable_static=yes <p>
 redirect = / /NIKO/static/config/index.html <p>
-
-
+CTRL + X > Y    For save Config <p>
 
 
 nano /etc/asterisk/manager.conf <p>
+enabled = yes <p>
+webenabled = yes <p>
+[user] <p>
+secret = usermysecret <p>
+read = system,call,log,verbose,agent,user,config,dtmf,reporting,cdr,dialplan <p>
+write = system,call,agent,user,config,command,reporting,originate,message <p>
 CTRL + X > Y    For save Config <p>
 
 user = USER	<p>
 pass = Pass     <p>
 
 ===== 3 ===== <p>
+ldconfig <p>
 chown -R asterisk:asterisk /var/spool/asterisk /var/run/asterisk /etc/asterisk /var/{lib,log,spool}/asterisk /usr/lib/asterisk <p>
 ===== 4 ===== <p>
 systemctl start asterisk <p>
