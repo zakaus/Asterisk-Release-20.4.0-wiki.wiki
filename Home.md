@@ -61,7 +61,7 @@ asterisk -rvvv <p>
 
 cd /usr/src && svn co http://svn.digium.com/svn/asterisk-gui/trunk asterisk-gui <p>
 ===== 1 ===== <p>
-cd /usr/src && cd asterisk-gui && ./configure && make && make install && cd /usr/src && cd asterisk-13.23.0 && make samples <p>
+cd /usr/src && cd asterisk-gui && ./configure && make && make install && cd /usr/src && cd asterisk-18.4.0 && make samples <p>
 
 ===== 2 ===== <p>
 
