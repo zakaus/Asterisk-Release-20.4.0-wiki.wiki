@@ -79,6 +79,7 @@ CTRL + X > Y    For save Config <p>
 nano /etc/asterisk/manager.conf <p>
 enabled = yes <p>
 webenabled = yes <p>
+bindaddr = 0.0.0.0 <p>
 [user] <p>
 secret = usermysecret <p>
 read = system,call,log,verbose,agent,user,config,dtmf,reporting,cdr,dialplan <p>
